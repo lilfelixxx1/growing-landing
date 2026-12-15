@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О себе | Growing Landing</title>
+    <!-- Подключаем стили напрямую из этой же папки -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <div class="brand">
+                <span class="brand-mark">G</span>growing landing<span class="brand-dot">.</span>
+            </div>
+            <nav class="nav">
+                <a href="index.html">Главная (Лаба 8)</a>
+                <a href="about.html" style="color: var(--accent); font-weight: 800;">Обо мне</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+        <!-- ЛАБОРАТОРНАЯ РАБОТА №6: Базовые динамические элементы профиля -->
+        <div class="about-panel">
+            <h1 id="student-name">Загрузка имени...</h1>
+            <p class="section-label" id="student-role">Загрузка профессии...</p>
+            <p id="student-city">Загрузка города...</p>
+            <p id="student-desc" class="hero-description">Загрузка описания...</p>
+        </div>
+
+        <div class="about-panel">
+            <h2>Моя статистика (Лаба 6)</h2>
+            <p id="stat-total-projects">Всего проектов: --</p>
+            <p id="stat-average-speed">Средняя скорость обучения: -- месяцев на проект</p>
+            <p id="stat-type-cast">Преобразованная строка: --</p>
+        </div>
+
+        <div class="about-panel">
+            <h2>Динамический текст профиля (Лаба 6)</h2>
+            <p id="concat-string">Строка конкатенации загружается...</p>
+            <p id="template-string">Шаблонная строка загружается...</p>
+        </div>
+        
+        <!-- ЛАБОРАТОРНАЯ РАБОТА №7: Контейнеры будут созданы скриптом динамически -->
+    </main>
+
+    <!-- Подключаем изолированный скрипт для страницы About -->
+    <script src="about.js" defer></script>
+</body>
+</html>
